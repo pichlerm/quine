@@ -14,15 +14,16 @@ To compile:
   javac PrintMe.java
 
 To run:
-  java PrintMe.java > PrintMe.out
+  java PrintMe > PrintMe.out
 
 To compare:
   diff PrintMe.java PrintMe.out
 
-If you saved the source file in Unix-style (just \n, not \r\n, no trailing newline) the output
+If you saved the source file in Unix-style (just \n, not \r\n, no trailing newline ¹) the output
 will be 100% identical to the source, otherwise you will encounter differences in line-ending
 (use diff -w to igore them): even if  a source file has Windows line endings (\r\n), the
 lines within text blocks will only be terminated with newlines (\n).
+¹) the file PrintMe.java happens to have exactly 500 bytes then.
 
 Author: Michael Pichler.
 Version 1.0 of 6. 6. 2026.
