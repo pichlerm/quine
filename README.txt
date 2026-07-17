@@ -25,6 +25,10 @@ will be 100% identical to the source, otherwise you will encounter differences i
 lines within text blocks will only be terminated with newlines (\n).
 ¹) the file PrintMe.java happens to have exactly 500 bytes then.
 
+You are no Java developer yourself (no JDK installed), but are still curios?
+Use an Online Java Compiler like JDoodle to compile and run PrintMe.java
+(output may contain leading/trailing whitespace or changed line-delimiters).
+
 Author: Michael Pichler.
 Version 1.0 of 6. 6. 2026.
 License: GNU GPL - redistribution in source code only :-)
